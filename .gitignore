@@ -1,0 +1,27 @@
+# Terraform specific ignores
+# Local .terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Crash log files
+crash.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan output files
+*.tfplan
+
+# Sensitive variable files (if any)
+*.auto.tfvars
+*.auto.tfvars.json
+
+# .terraform.lock.hcl (optional, but often committed)
+# Uncomment the following line if you prefer not to commit lock files
+# .terraform.lock.hcl
